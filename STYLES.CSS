@@ -1,0 +1,192 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eafff2;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #008000;
+    padding: 10px;
+    animation: slideDown 1s ease;
+}
+
+header img {
+    height: 70px;
+    margin-right: 15px;
+}
+
+header h1 {
+    color: black;
+    font: arial;
+    font-size: xx-large;
+}
+.h2 {
+    color: #006600;
+    font-size: 40px;
+   
+}
+
+nav {
+    background-color: #006600;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav ul li:hover {
+    background-color: #00aa00;
+}
+
+.service-category{
+    font-size: 20px;
+    font-weight: bold;
+    color: #008000;
+}
+
+/* Dropdown */
+nav ul li ul {
+    display: none;
+    position: absolute;
+    background-color: #009900;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li a {
+    padding: 10px;
+}
+
+/* Main */
+main {
+    padding: 20px;
+    background-color: linear-gradient(to right, #079e1b, #5fa9ee);
+    animation: fadeIn 2s ease;
+    flex:1;
+}
+/* Service headings */
+ul.services li.service-item {
+    background-color: #ffffff;
+    border: 2px solid #008000;
+    color: #008000; /* green font */
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    position: relative;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Arrow */
+ul.services li.service-item::after {
+    content: "▼";
+    position: absolute;
+    right: 15px;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+/* Rotate arrow when active */
+ul.services li.service-item.active::after {
+    transform: rotate(180deg);
+}
+
+/* Description (hidden by default) */
+ul.services li .description {
+    display: none;
+    padding: 10px 15px;
+    background-color: #f0fff0;
+    border-left: 2px solid #008000;
+    border-right: 2px solid #008000;
+    border-bottom: 2px solid #008000;
+    margin-top: -2px;
+    font-size: 16px;
+    color: #006600;
+}
+
+footer {
+    background-color: #008000;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Form */
+form {
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #008000;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+@keyframes slideDown {
+    from {transform: translateY(-50px);}
+    to {transform: translateY(0);}
+}
+.slider {
+  width: 50%;
+  height: 300PX;
+  position: relative;
+  overflow: hidden;
+  border: #009900 solid 10px;
+  align-self: center;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+ .line{
+    width: 100%;
+    height: 10px;
+    background-color: #008000;
+ }
